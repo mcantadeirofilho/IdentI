@@ -1,0 +1,56 @@
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  background: #000;
+  color: #fff;
+}
+
+.hero {
+  text-align: center;
+  padding: 120px 20px;
+  background: #000;
+}
+
+.hero h1 {
+  font-size: 64px;
+  color: #D4AF37;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  background: #D4AF37;
+  color: #000;
+  text-decoration: none;
+  border-radius: 6px;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+.section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.section.dark {
+  background: #1A1A1A;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.card {
+  padding: 20px;
+  border: 1px solid #D4AF37;
+  border-radius: 10px;
+}
+
+.cta {
+  padding: 100px 20px;
+  text-align: center;
+  background: #000;
+}

@@ -1,0 +1,24 @@
+identi-web/
+  app/
+    layout.js
+    page.js
+    quiz/
+      page.js
+    result/
+      page.js
+    report/
+      page.js
+  components/
+    Header.js
+    Button.js
+    Card.js
+  lib/
+    archetypeEngine.js
+    quizEngine.js
+    questions.js
+    archetypes.js
+  public/
+    logo.svg
+  styles/
+    globals.css
+  package.json
